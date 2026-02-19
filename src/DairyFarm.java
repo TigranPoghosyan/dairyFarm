@@ -12,7 +12,6 @@ public class DairyFarm {
             System.out.println("Error: Parent " + parentCowId + " doesn't exist or is dead!");
             return;
         }
-
         Cow child = new Cow(childCowId, childNickName);
 
         if (parent.firstChild == null) {

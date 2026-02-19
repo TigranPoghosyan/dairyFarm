@@ -4,8 +4,8 @@ public class Main {
 
         DairyFarm dairyFarm = new DairyFarm(1,"Molly");
 
-        dairyFarm.giveBirth(1,2,"Belly");
         dairyFarm.giveBirth(1,3,"John");
+        dairyFarm.giveBirth(1,2,"Belly");
         dairyFarm.giveBirth(2,4,"Anthony");
         dairyFarm.giveBirth(2,5,"Lui");
         dairyFarm.giveBirth(5,7,"Luna");
